@@ -26,7 +26,7 @@ Core, and I like taking them past localhost to the people who use them.
 
 During my internship at MOHTAWA I worked on Abrim, an AI contract editor (React,
 TypeScript, NestJS, PostgreSQL, Prisma). I also lead the team behind RASD, a heart-rate
-session analysis assistant and a SAIF 2026 finalist.
+session analysis assistant that won the bronze medal at SAIF 2026.
 
 ## Get in touch
 
